@@ -2,6 +2,8 @@
 
 Counts how many hours you actually spent in CMD.
 
+![Время в CMD](screenshots/cmd.png)
+
 **Платформа:** Java · Java
 
 ## Что делает
